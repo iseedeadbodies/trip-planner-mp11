@@ -32,12 +32,13 @@ export async function loadTrip(countryCode, dates) {
     return { place, days }
   })()
 
-  const [weather, rates, holidays, route] = await Promise.allSettled([
-    capitalAndWeather,
-    loadRates(),
-    loadHolidays(country.cca2, dates),
-    loadGraph().then((g) => shortestPath(g, HOME, countryCode)),
-  ])
+  const weather = capitalAndWeather
+  const rates = loadRates()
+  const holidays = loadHolidays(country.cca2, dates)
+  const route = loadGraph().then((g) => shortestPath(g, HOME, countryCode))
 
-  return { country, code: currencyOf(country), beyond, weather, rates, holidays, route }
+  // Промисы отдаются по отдельности: каждый блок страницы ждёт только свой.
+  // all — общий итог через Promise.allSettled (ошибка одного не ломает другие).
+  const all = Promise.allSettled([weather, rates, holidays, route])
+  return { country, code: currencyOf(country), forecastDates: fDates, beyond, weather, rates, holidays, route, all }
 }

@@ -7,7 +7,7 @@ export function loadHolidaysYear(year, cca2) {
     try {
       const data = await getJson(url, 'Праздники')
       if (!Array.isArray(data)) return { available: false, list: [] }
-      return { available: true, list: data.map((h) => ({ date: h.date, name: h.localName && h.name ? h.name : h.name || h.localName })) }
+      return { available: true, list: data.map((h) => ({ date: h.date, name: h.name || h.localName })) }
     } catch (e) {
       if (e.status === 404 || e.status === 400) return { available: false, list: [] }
       throw e
