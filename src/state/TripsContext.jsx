@@ -29,7 +29,6 @@ export function TripsProvider({ children }) {
   return <TripsContext.Provider value={{ state, dispatch }}>{children}</TripsContext.Provider>
 }
 
-// eslint-disable-next-line react-refresh/only-export-components
 export function useTrips() {
   return useContext(TripsContext)
 }
