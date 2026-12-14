@@ -1,0 +1,93 @@
+{
+ "results": [
+  {
+   "id": 611717,
+   "name": "Tbilisi",
+   "latitude": 41.69143,
+   "longitude": 44.83412,
+   "elevation": 433.0,
+   "feature_code": "PPLC",
+   "country_code": "GE",
+   "admin1_id": 611716,
+   "timezone": "Asia/Tbilisi",
+   "population": 1049498,
+   "country_id": 614540,
+   "country": "Georgia",
+   "admin1": "Tbilisi"
+  },
+  {
+   "id": 13645657,
+   "name": "Tbilisi Quarter",
+   "latitude": 51.52009,
+   "longitude": 30.76051,
+   "elevation": 147.0,
+   "feature_code": "PPLX",
+   "country_code": "UA",
+   "admin1_id": 703446,
+   "admin2_id": 688721,
+   "admin3_id": 13543325,
+   "timezone": "Europe/Kyiv",
+   "population": 1000,
+   "country_id": 690791,
+   "country": "Ukraine",
+   "admin1": "Kyiv Oblast",
+   "admin2": "Vyshhorod Raion",
+   "admin3": "Slavutytska Terytorialna Hromada"
+  },
+  {
+   "id": 799930,
+   "name": "Tbilisi Marneuli",
+   "latitude": 41.45928,
+   "longitude": 44.78337,
+   "elevation": 398.0,
+   "feature_code": "AIRF",
+   "country_code": "GE",
+   "admin1_id": 865536,
+   "timezone": "Asia/Tbilisi",
+   "country_id": 614540,
+   "country": "Georgia",
+   "admin1": "Kvemo Kartli"
+  },
+  {
+   "id": 11500285,
+   "name": "Tbilisi Soganlug",
+   "latitude": 41.65147,
+   "longitude": 44.93361,
+   "elevation": 377.0,
+   "feature_code": "AIRF",
+   "country_code": "GE",
+   "admin1_id": 611716,
+   "timezone": "Asia/Tbilisi",
+   "country_id": 614540,
+   "country": "Georgia",
+   "admin1": "Tbilisi"
+  },
+  {
+   "id": 11951441,
+   "name": "Tbilisi Waterfall",
+   "latitude": 41.68674,
+   "longitude": 44.80896,
+   "elevation": 434.0,
+   "feature_code": "FLLS",
+   "country_code": "GE",
+   "timezone": "Asia/Tbilisi",
+   "country_id": 614540,
+   "country": "Georgia"
+  },
+  {
+   "id": 6452621,
+   "name": "Tbilisi International Airport",
+   "latitude": 41.66951,
+   "longitude": 44.9546,
+   "elevation": 495.0,
+   "feature_code": "AIRP",
+   "country_code": "GE",
+   "admin1_id": 865536,
+   "timezone": "Asia/Tbilisi",
+   "country_id": 614540,
+   "country": "Georgia",
+   "admin1": "Kvemo Kartli"
+  }
+ ],
+ "generationtime_ms": 0.20670891
+}

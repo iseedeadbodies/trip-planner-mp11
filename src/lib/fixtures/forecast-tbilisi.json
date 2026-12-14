@@ -1,0 +1,63 @@
+{
+ "latitude": 41.644653,
+ "longitude": 44.8827,
+ "generationtime_ms": 0.27883052825927734,
+ "utc_offset_seconds": 14400,
+ "timezone": "Asia/Tbilisi",
+ "timezone_abbreviation": "GMT+4",
+ "elevation": 445.0,
+ "daily_units": {
+  "time": "iso8601",
+  "temperature_2m_max": "°C",
+  "precipitation_probability_max": "%",
+  "sunshine_duration": "s",
+  "wind_speed_10m_max": "km/h"
+ },
+ "daily": {
+  "time": [
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "temperature_2m_max": [
+   10.9,
+   6.8,
+   6.5,
+   5.3,
+   5.4,
+   6.0,
+   7.2
+  ],
+  "precipitation_probability_max": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   0
+  ],
+  "sunshine_duration": [
+   28800.0,
+   28800.0,
+   3403.02,
+   28800.0,
+   29233.72,
+   29326.59,
+   29344.14
+  ],
+  "wind_speed_10m_max": [
+   32.0,
+   14.0,
+   26.5,
+   41.1,
+   28.0,
+   7.4,
+   7.7
+  ]
+ }
+}
